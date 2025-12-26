@@ -1,0 +1,13 @@
+{
+  "name": "@shopify-serverless/functions",
+  "version": "0.0.1",
+  "type": "module",
+  "dependencies": {
+    "@shopify-serverless/core": "*",
+    "sst": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.131",
+    "@types/node": "^20.11.0"
+  }
+}

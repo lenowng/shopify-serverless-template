@@ -1,0 +1,28 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+# Obtain from Shopify Partner Dashboard -> Apps -> Your App -> Client Credentials
+client_id = "YOUR_CLIENT_ID"
+name = "your-app-name"
+
+# The HTTPS URL of your tunnel (e.g., ngrok, Cloudflare). 
+# Example: "https://abc-123.ngrok-free.dev"
+application_url = "https://your-tunnel-url.ngrok-free.dev"
+embedded = true
+
+[build]
+automatically_update_urls_on_dev = true
+include_config_on_deploy = true
+
+[webhooks]
+api_version = "2026-01"
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "read_products,write_products"
+
+[auth]
+# Provide the URL of your SST Backend API + "/auth/callback"
+# Example: "https://xxx.execute-api.ap-southeast-1.amazonaws.com/auth/callback"
+redirect_urls = [
+  "https://your-api-url.execute-api.region.amazonaws.com/auth/callback",
+]

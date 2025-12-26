@@ -1,0 +1,25 @@
+# Node
+node_modules
+dist
+.env
+.env.local
+
+# SST
+.sst/
+.open-next/
+
+# IDE
+.vscode
+.idea
+*.swp
+
+# OS
+.DS_Store
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Shopify
+.shopify/

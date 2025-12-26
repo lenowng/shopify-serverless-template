@@ -1,0 +1,31 @@
+{
+  "name": "shopify-serverless-template",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "sst dev",
+    "deploy": "sst deploy",
+    "remove": "sst remove",
+    "typecheck": "tsc --noEmit",
+    "shopify:link": "shopify app config link",
+    "shopify:push": "shopify app deploy",
+    "shopify:info": "shopify app info"
+  },
+  "devDependencies": {
+    "@shopify/app": "^3.50.0",
+    "@shopify/cli": "^3.50.0",
+    "@types/node": "^20.11.0",
+    "aws-cdk-lib": "2.130.0",
+    "constructs": "10.3.0",
+    "sst": "^3.0.0",
+    "typescript": "^5.3.3"
+  },
+  "workspaces": [
+    "packages/*",
+    "frontend"
+  ],
+  "optionalDependencies": {
+    "@esbuild/linux-x64": "^0.27.2"
+  }
+}
